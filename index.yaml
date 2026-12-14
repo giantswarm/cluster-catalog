@@ -91529,6 +91529,36 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-eks/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-eks-37.1.0-5724ea2fe9e0f6c1630ed8bc04fe5050fb3952bd.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-5724ea2fe9e0f6c1630ed8bc04fe5050fb3952bd/README.md
+      io.giantswarm.application.restrictions.compatible-providers: aws,capa
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-5724ea2fe9e0f6c1630ed8bc04fe5050fb3952bd/helm/release-chart/values.schema.json
+    apiVersion: v2
+    appVersion: 4.3.0
+    created: "2026-12-14T09:32:13.062434338Z"
+    dependencies:
+    - name: cluster
+      repository: https://giantswarm.github.io/cluster-catalog
+      version: 9.6.0
+    description: A helm chart for creating Cluster API EKS clusters with the AWS infrastructure
+      provider (CAPA).
+    digest: 40b2ba9e8423394ccc8b427e2c4302ad391d2d41dd595b9c18e4fe2fb02a1fdb
+    home: https://github.com/giantswarm/releases
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    name: release-eks
+    sources:
+    - https://github.com/giantswarm/cluster-eks
+    type: application
+    urls:
+    - https://giantswarm.github.io/cluster-catalog/release-eks-37.1.0-5724ea2fe9e0f6c1630ed8bc04fe5050fb3952bd.tgz
+    version: 37.1.0-5724ea2fe9e0f6c1630ed8bc04fe5050fb3952bd
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-eks/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-eks-37.0.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.0.0/README.md
       io.giantswarm.application.restrictions.compatible-providers: aws,capa
@@ -120473,4 +120503,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-catalog/release-vsphere-0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49.tgz
     version: 0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49
-generated: "2026-12-14T09:32:00.340164549Z"
+generated: "2026-12-14T09:32:13.052899527Z"
