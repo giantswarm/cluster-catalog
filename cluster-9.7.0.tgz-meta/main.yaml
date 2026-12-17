@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/app-type: cluster
+  application.giantswarm.io/team: tenet
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/cluster/issues\n"
+chartApiVersion: v2
+chartFile: cluster-9.7.0.tgz
+dateCreated: '2026-12-17T20:54:43.986067Z'
+digest: 8f3b37c53df972cc95d19b989d238251b246bfa42bc0cdd9cb21d4c86f205c43
+home: https://github.com/giantswarm/cluster
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
