@@ -29628,6 +29628,37 @@ entries:
       io.giantswarm.application.app-type: cluster
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-aks-37.1.0-993a54ee29e0aeab2e9537dad5a003519f0e9eae.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-993a54ee29e0aeab2e9537dad5a003519f0e9eae/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-993a54ee29e0aeab2e9537dad5a003519f0e9eae/helm/release-chart/values.schema.json
+    apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-17T08:53:49.033458745Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.6.0
+    description: A Helm chart for creating Cluster API clusters with the Azure infrastructure
+      provider (CAPZ) in AKS mode.
+    digest: d443ecd4fedfec1fa7ff3fc79962fdb17d69643ed702ddedda58b698088f2344
+    home: https://github.com/giantswarm/releases
+    icon: https://s.giantswarm.io/app-icons/azure/1/light.svg
+    name: release-aks
+    sources:
+    - https://github.com/giantswarm/cluster-aks
+    type: application
+    urls:
+    - https://giantswarm.github.io/cluster-catalog/release-aks-37.1.0-993a54ee29e0aeab2e9537dad5a003519f0e9eae.tgz
+    version: 37.1.0-993a54ee29e0aeab2e9537dad5a003519f0e9eae
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-aks/issues
+      io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-aks-37.1.0-8cd26a89a181627c6cb3e5b85415204a238ab322.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-8cd26a89a181627c6cb3e5b85415204a238ab322/README.md
       io.giantswarm.application.team: phoenix
@@ -122040,4 +122071,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-catalog/release-vsphere-0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49.tgz
     version: 0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49
-generated: "2026-12-17T08:53:52.511417851Z"
+generated: "2026-12-17T08:53:49.01730697Z"
