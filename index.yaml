@@ -56225,6 +56225,41 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-azure/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-azure-37.1.0-1d1b6d62d85c94dff656480b963349a4f0fb0519.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-1d1b6d62d85c94dff656480b963349a4f0fb0519/README.md
+      io.giantswarm.application.restrictions.compatible-providers: azure
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-1d1b6d62d85c94dff656480b963349a4f0fb0519/helm/release-chart/values.schema.json
+    apiVersion: v2
+    appVersion: 10.7.1
+    created: "2026-12-18T11:14:01.964614706Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.6.0
+    description: A helm chart for creating Cluster API clusters with the Azure provider
+      (CAPZ).
+    digest: a4733f05435453199c1e9d42062aa0ed79ad5deda3e97c822ba79bb4ada54690
+    home: https://github.com/giantswarm/releases
+    icon: https://s.giantswarm.io/app-icons/azure/1/light.svg
+    keywords:
+    - capz
+    - azure
+    maintainers:
+    - email: team-phoenix@giantswarm.io
+      name: Team Phoenix
+    name: release-azure
+    sources:
+    - https://github.com/giantswarm/cluster-azure
+    urls:
+    - https://giantswarm.github.io/cluster-catalog/release-azure-37.1.0-1d1b6d62d85c94dff656480b963349a4f0fb0519.tgz
+    version: 37.1.0-1d1b6d62d85c94dff656480b963349a4f0fb0519
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-azure/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-azure-37.1.0-1b54d87f2fff18908c5f950eb49ff5b35934b57a.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v37.1.0-1b54d87f2fff18908c5f950eb49ff5b35934b57a/README.md
       io.giantswarm.application.restrictions.compatible-providers: azure
@@ -122904,4 +122939,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-catalog/release-vsphere-0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49.tgz
     version: 0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49
-generated: "2026-12-18T10:46:03.049584181Z"
+generated: "2026-12-18T11:14:01.954578417Z"
