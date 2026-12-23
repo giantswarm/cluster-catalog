@@ -42885,6 +42885,41 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-aws/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-aws-35.4.1-56746e394eaf1548e79da270a1962b96ead68e90.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v35.4.1-56746e394eaf1548e79da270a1962b96ead68e90/README.md
+      io.giantswarm.application.restrictions.compatible-providers: aws
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v35.4.1-56746e394eaf1548e79da270a1962b96ead68e90/helm/release-chart/values.schema.json
+    apiVersion: v2
+    appVersion: 10.6.1
+    created: "2026-12-23T13:28:35.60284929Z"
+    dependencies:
+    - name: cluster
+      repository: https://giantswarm.github.io/cluster-catalog
+      version: 8.5.0
+    description: A helm chart for creating Cluster API clusters with the AWS provider
+      (CAPA).
+    digest: c8c84f9cc5b4e631af4631bc5e88fb12cb62b0c1670286073cd19f74834247b5
+    home: https://github.com/giantswarm/releases
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    keywords:
+    - capa
+    - aws
+    maintainers:
+    - email: team-phoenix@giantswarm.io
+      name: Team Phoenix
+    name: release-aws
+    sources:
+    - https://github.com/giantswarm/cluster-aws
+    urls:
+    - https://giantswarm.github.io/cluster-catalog/release-aws-35.4.1-56746e394eaf1548e79da270a1962b96ead68e90.tgz
+    version: 35.4.1-56746e394eaf1548e79da270a1962b96ead68e90
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-aws/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-aws-35.4.1-4419bd52ea6502e282235a4e7851207a620b64e9.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v35.4.1-4419bd52ea6502e282235a4e7851207a620b64e9/README.md
       io.giantswarm.application.restrictions.compatible-providers: aws
@@ -123144,4 +123179,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-catalog/release-vsphere-0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49.tgz
     version: 0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49
-generated: "2026-12-23T12:25:02.948788711Z"
+generated: "2026-12-23T13:28:35.590887188Z"
