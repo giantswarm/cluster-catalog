@@ -82467,6 +82467,41 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-cloud-director/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-cloud-director-35.1.1-7ab442df44e0831ddc3e30e1c5c44f3d50107eac.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v35.1.1-7ab442df44e0831ddc3e30e1c5c44f3d50107eac/README.md
+      io.giantswarm.application.restrictions.compatible-providers: cloud-director
+      io.giantswarm.application.team: rocket
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v35.1.1-7ab442df44e0831ddc3e30e1c5c44f3d50107eac/helm/release-chart/values.schema.json
+    apiVersion: v2
+    appVersion: 7.3.1
+    created: "2026-12-28T09:12:27.784151474Z"
+    dependencies:
+    - name: cluster
+      repository: https://giantswarm.github.io/cluster-catalog
+      version: 8.3.1
+    description: A helm chart for creating Cluster API clusters with the VMware Cloud
+      Director (VCD) infrastructure provider (CAPVCD).
+    digest: 54dda1cfdcc142c9e9df734d7fb70afb291b7ce9d63bc42414fefc767e98f129
+    home: https://github.com/giantswarm/releases
+    icon: https://s.giantswarm.io/app-icons/vmware-cloud-director/1/icon_light.png
+    keywords:
+    - capvcd
+    - cloud-director
+    maintainers:
+    - email: team-rocket@giantswarm.io
+      name: Team Rocket
+    name: release-cloud-director
+    sources:
+    - https://github.com/giantswarm/cluster-cloud-director
+    urls:
+    - https://giantswarm.github.io/cluster-catalog/release-cloud-director-35.1.1-7ab442df44e0831ddc3e30e1c5c44f3d50107eac.tgz
+    version: 35.1.1-7ab442df44e0831ddc3e30e1c5c44f3d50107eac
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-cloud-director/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-catalog/release-cloud-director-35.1.1-5f44faa57aa8f5d283556178593f2b77232f0e2e.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/releases/refs/tags/v35.1.1-5f44faa57aa8f5d283556178593f2b77232f0e2e/README.md
       io.giantswarm.application.restrictions.compatible-providers: cloud-director
@@ -123489,4 +123524,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-catalog/release-vsphere-0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49.tgz
     version: 0.0.0-dev.capi-34-4-0.2026-06-01.14-47-49
-generated: "2026-12-28T09:12:26.775869332Z"
+generated: "2026-12-28T09:12:27.775434807Z"
